@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8f0;
+    color: #2e5a2e;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #2e8b57;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+main, article, section, div, footer {
+    padding: 20px 40px;
+}
+
+h1 {
+    color: #1e5631;
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #2e7d32;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+ol, ul {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-left: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+}
+
+table, th, td {
+    border: 1px solid #2e8b57;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+img {
+    margin: 15px 0;
+    border: 2px solid #a8d5a2;
+}
+
+label {
+    font-size: 16px;
+    color: #1e5631;
+    margin-top: 15px;
+    display: block;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 300px;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #2e8b57;
+    border-radius: 0;
+    font-size: 14px;
+}
+
+input[type="submit"],
+input[type="button"] {
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+.question h3 {
+    margin-top: 25px;
+}
+
+.options label {
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 16px;
+    color: #2e5a2e;
+}
+
+footer {
+    background-color: #e8f5e9;
+    border-top: 2px solid #2e8b57;
+    margin-top: 30px;
+}
+
+#kaskad {
+    text-align: center;
+    padding: 15px;
+    background-color: #c8e6c9;
+    color: #1e5631;
+    font-size: 14px;
+}

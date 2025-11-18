@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet"href=style.css> 
+</head>
+<body>
+  <nav>
+<a href="#block1" style="color: #FFFFFF;">О проекте</a>
+<a href="#block2" style="color: #FFFFFF;">Популярные направления</a>
+<a href="#block3" style="color: #FFFFFF;">Галерея</a>
+<a href="#Zakaz_tura" style="color: #FFFFFF;">Заказ тура</a>
+<a href="#Kontakty" style="color: #FFFFFF;">Контакты</a> 
+ </nav> 
+<main>
+<h1 id="block1">О проекте</h1>
+<p>Добро пожаловать на сайт туристической компании "Каскад".</p>
+<p>Здесь вы найдете информацию об одном из самых красивых уголков России - Северном Кавказе.</p>
+<p>Северный Кавказ — регион с уникальной природой, богатой культурой и древней историей. Здесь Вас ждут захватывающие горные пейзажи, древние памятники архитектуры, гостеприимные народы и редкая возможность соприкоснуться с самобытными традициями.</p>
+</main>
+
+<article>
+<h1 id="block2">Популярные направления</h1>
+<h3>Топ-5 направлений на Северном Кавказе в 2025 году:</h3>
+ <ol id="blek">
+  <li>Карачаево-Черкесская Республика</li>
+  <li>Республика Дагестан</li>
+  <li>Республика Адыгея</li>
+  <li>Чеченская Республика</li>
+  <li>Республика Северная Осетия-Алания</li>
+</ol>
+<h3>Сравнительные характеристики</h3>
+<table>
+ <tr>
+  <td><h4>Республика</h4></td>
+  <td><h4>Лучшее время для посещения</h4></td>
+  <td><h4>Стоимость тура на 4 дня /3 ночи</h4></td>
+ </tr>
+ <tr>
+  <td>Карачаево-Черкессия</td>
+  <td>круглый год</td>
+  <td>от 25 800 руб. с чел. </td> 
+ </tr>
+ <tr>
+  <td>Дагестан</td>
+  <td>круглый год</td>
+  <td>от 25 800 руб. с чел. </td> 
+  </tr>
+ <tr>
+  <td>Адыгея</td>
+  <td>круглый год</td>
+  <td>от 22 200 руб. с чел. </td> 
+ </tr>
+ <tr>
+  <td>Чечня</td>
+  <td>круглый год</td>
+  <td>от 26 000 руб. с чел.</td> 
+ </tr>
+ <tr>
+  <td>Северная Осетия-Алания</td>
+  <td>круглый год</td>
+  <td>от 21 500 руб. с чел.</td> 
+ </tr>
+</table>
+</article>
+
+<section>
+<h1 id="block3">Галерея</h1>
+<h3>город Черкесск</h3>
+<img src="CHERKESSK.jpg"  height="200px" width="250px">
+
+<p>Черкесск — столица Карачаево-Черкесской Республики</p>
+<h3>город Махачкала</h3>
+<img src="MAKHACHKALA.jpg" height="200px" width="250px">
+
+<p>Махачкала — столица Республики Дагестан</p>
+<h3>город Майкоп</h3>
+<img src="MAYKOP.jpg" height="200px" width="250px">
+
+<p>Майкоп — столица Республики Адыгея</p>
+<h3>город Грозный</h3>
+<img src="GROZNYI.jpg" height="200px" width="250px">
+
+<p>Грозный — столица Чеченской Республики</p>
+<h3>город Владикавказ</h3>
+<img src="VLADIKAVKAZ1.jpg" height="200px" width="250px">
+
+<p>Владикавказ — столица Республики Северная Осетия-Алания</p>
+<h3>Больше информации и фотографий на ресурсах:</h3>
+<ul>
+<li><a href="https://dzen.ru/a/ZumNK-aZ_nMk5KfE">Основные достопримечательности Карачаево-Черкессии</a></li>
+<li><a href="https://dzen.ru/a/YzGM12bPQ26vgBze">Основные достопримечательности Дагестана</a></li>
+<li><a href="https://dzen.ru/a/ZkRm-A15lFlHctiD">Основные достопримечательности Адыгеи</a></li>
+<li><a href="https://dzen.ru/a/Z6Cy8Vn1jEBw60Re">Основные достопримечательности Чечни</a></li>
+<li><a href="https://dzen.ru/a/Y_JmhrPnDmYVgzru">Основные достопримечательности Северной Осетии-Алании</a></li>
+</ul>
+</section>
+</section>
+
+
+<div>
+<h1 id="Zakaz_tura">Заказ тура</h1>
+<label for="user_name">Ваше имя:</label><br>
+<input type="text"name="name" id="user_name" placeholder="Введите ваше имя"><br>
+<label for="user_surname">Ваша фамилия:</label><br>
+<input type="text" name="surname" id="user_surname" placeholder="Введите вашу фамилию"><br>
+<label for="email">Email:</label><br>
+<input type="text" name="email" id="email" placeholder="Введите вашу электронную почту"><br>
+<label for="user_city">Выберите республику для посещения:</label><br>
+<select name="city">
+<option value="vibor">--Выберите республику--</option>
+<option value="adg">Адыгея</option>
+<option value="dgs">Дагестан</option>
+<option value="kch">Карачаево-Черкесская</option>
+<option value="chech">Чеченская</option>
+<option value="soa">Северная Осетия-Алания</option>
+</select>
+  </style>
+<div class="question">
+  <h3>Предпочтительный тип путешествия:</h3>
+  <div class="options">
+    <label><input type="radio" name="q1" value="grp" required> Групповой</label>
+    <label><input type="radio" name="q1" value="ind"> Индивидуальный</label>
+  </div>
+</div>
+
+<div class="question">
+  <h3>Выберите дополнительные услуги:</h3>
+  <div class="options">
+    <label><input type="checkbox" name="q2[]" value="gid"> Гид</label>
+    <label><input type="checkbox" name="q2[]" value="trf"> Трансфер</label>
+    <label><input type="checkbox" name="q2[]" value="str"> Страховка</label>
+    <label><input type="checkbox" name="q2[]" value="другое"> Другое</label>
+  </div>
+</div>
+  <div class="pogelaniya">      
+<label for="pogelaniya">Комментарии и пожелания:</label><br>
+<textarea name="massage" rows="3" cols="40"></textarea><br>
+<input type="submit" value="Отправить данные"id="submit1">
+<input type="button" value="Очистить форму" id="button1">
+</div>
+
+
+<footer>
+<h1 id="Kontakty">Контакты</h1>
+<h4>ООО «Каскад» (№ РТА 0000000 в едином федеральном реестре турагентов)</h4> 
+<ul>
+<li>Адрес: Краснодар, ул. Красная, д. 15</li>
+<li>Телефон: <span id="telefon">+7 (861)-000-00-00</span> 
+</li>
+<li>Email:<span id="pochta">123@gmail.com</span></li>
+</ul>
+
+<p>Этот веб-сайт использует cookie-файлы.
+Подтвердите свое согласие на использование cookie-файлов в соответствии с нашей Политикой конфидициальности
+и на Обработку Ваших персональных данных</p>
+<input type="checkbox" required />
+<input type="submit" value="Согласен"> <br>
+</footer>
+
+<p id="kaskad">© 2025 ООО «Каскад». Все права защищены.</p>
+</body>
+</html>           
